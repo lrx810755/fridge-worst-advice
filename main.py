@@ -8,6 +8,7 @@ from pathlib import Path
 
 # One line of terrible advice a smart fridge gives its owner.
 # One line, 115 characters, within the 1-280 character limit.
+# Entry is 115 chars of a 280-char limit; entry.txt has no trailing newline.
 WORD = "Your fridge here: those leftovers aren't expired, they're marinating in regret; eat them now, before they unionize."
 
 
